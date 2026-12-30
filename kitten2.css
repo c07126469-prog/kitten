@@ -1,0 +1,26 @@
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html,body{margin:0;height:100%;overflow:hidden;background:#2b2350;font:500 16px Fredoka,system-ui,sans-serif;color:#fff}
+canvas{position:fixed;inset:0;touch-action:none}
+#hud{position:fixed;left:0;right:0;top:0;padding:calc(12px + env(safe-area-inset-top,0px)) 16px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;text-shadow:0 2px 6px #0009}
+#score{font-size:28px;font-weight:700}
+#card{position:fixed;left:50%;bottom:calc(8% + env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:min(320px,86vw);background:#2b2350e8;border-radius:24px;padding:18px;text-align:center}
+h1{margin:0;font-size:30px;color:#ffc47a}
+button{font:700 18px Fredoka,sans-serif;background:#ffc47a;color:#2b2350;border:0;border-radius:99px;padding:10px 28px;cursor:pointer}
+#card.home:not([hidden]){inset:0;transform:none;width:auto;border-radius:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:24px;background:linear-gradient(#2b2350aa,#2b235055 50%,#2b2350dd)}
+#card.home h1{font-size:clamp(44px,11vw,84px);text-shadow:0 4px 0 #0006}
+#card p{max-width:34ch}
+#back{background:none;color:#fff;font-size:15px}
+#diff button{font-size:15px;padding:6px 14px;background:#fff2;color:#fff;margin:0 2px}
+#diff button[aria-pressed=true]{background:#8fe0ff;color:#2b2350}
+#card{max-height:84%;overflow-y:auto}
+#card.home:not([hidden]){max-height:none;justify-content:safe center}
+#card:not(.home) #shop{display:none}
+#shop{width:min(340px,100%);font-size:14px}
+#shop button{display:flex;justify-content:space-between;gap:8px;width:100%;margin-top:5px;font-size:14px;padding:8px 14px;background:#fff;text-align:left}
+#shop button:disabled{opacity:.5;cursor:default}
+button{box-shadow:0 4px 0 #0004;transition:transform .08s,filter .15s}
+button:hover:not(:disabled){filter:brightness(1.08)}
+button:active:not(:disabled){transform:translateY(3px);box-shadow:0 1px 0 #0004}
+button:focus-visible,input:focus-visible{outline:3px solid #8fe0ff;outline-offset:2px}
+#back{box-shadow:none}
+#exp{accent-color:#ffc47a}

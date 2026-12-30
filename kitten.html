@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kitten Getaway</title>
+<meta name="claude:search" content="A 3D endless chase game where you steer a kitten running from a dog, jumping over rocks on rolling hills at sunset. It has smooth subdivided animals, ray-traced shadows and an exposure slider.">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="hud"><div id="score">Fish 0/20</div><label>Exposure <input id="exp" type="range" min="0.3" max="2.5" step="0.05" value="1"></label></div>
+<div id="card" class="home"><h1 id="h">Kitten Getaway</h1><p id="msg">Win by catching 10 fish on Easy, 20 on Medium or 40 on Hard, and don’t let the dog catch you. Arrows or A and D steer, Space jumps. On a phone, hold a side to steer and tap the middle to jump.</p><div id="diff" role="group" aria-label="Difficulty"><button aria-pressed="false">Easy</button><button aria-pressed="true">Medium</button><button aria-pressed="false">Hard</button></div><button id="go">Play</button> <button id="back" hidden>Home</button><div id="shop"></div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
